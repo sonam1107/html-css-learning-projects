@@ -1,0 +1,307 @@
+/* Shared stylesheet for the Prestige School website (Webpage folder) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f9f9f9;
+    /* keeps the footer at the bottom even when a page is short */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ---------- Header and Navigation ---------- */
+header {
+    background-color: #0b3c5d;
+    color: #ffffff;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #ffd700;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    padding-bottom: 3px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffd700;
+}
+
+/* the link of the page you are on */
+nav ul li a.active {
+    color: #ffd700;
+    border-bottom: 2px solid #ffd700;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #0b3c5d;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #145a87;
+}
+
+/* ---------- Home page hero ---------- */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    max-width: 1000px; /* same width as .container so the left edges line up */
+    margin: 0 auto;
+    padding: 60px 2rem;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    color: #0b3c5d;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #b8860b; /* darker gold, readable on the light background */
+}
+
+.hero p {
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 411px; /* the photo's real width, so it never looks blurry */
+    justify-self: center;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Banner at the top of inner pages ---------- */
+.page-banner {
+    background-color: #0b3c5d;
+    color: #ffffff;
+    text-align: center;
+    padding: 50px 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.page-banner h1 {
+    font-size: 2.2rem;
+}
+
+.page-banner p {
+    color: #dbe7f0;
+}
+
+/* ---------- Page content ---------- */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 50px 2rem;
+}
+
+.container h2 {
+    color: #0b3c5d;
+    margin-bottom: 12px;
+}
+
+.container p {
+    margin-bottom: 15px;
+}
+
+.container ol,
+.container ul {
+    padding-left: 22px;
+    margin-bottom: 25px;
+}
+
+.container li {
+    margin-bottom: 6px;
+}
+
+/* ---------- Cards ---------- */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin: 20px 0 35px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 4px solid #ffd700;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+    color: #0b3c5d;
+    margin-bottom: 8px;
+}
+
+.card a {
+    color: #0b3c5d;
+    font-weight: 600;
+}
+
+/* ---------- Contact page ---------- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+address {
+    font-style: normal;
+    margin-bottom: 15px;
+}
+
+address a {
+    color: #0b3c5d;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-weight: 600;
+}
+
+.form input,
+.form textarea {
+    padding: 12px;
+    font-size: 1rem;
+    font-family: inherit;
+    border: 2px solid #8a9aa8;
+    border-radius: 6px;
+}
+
+.form input:focus,
+.form textarea:focus {
+    outline: none;
+    border-color: #0b3c5d;
+}
+
+.form .btn {
+    align-self: flex-start;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: #0b3c5d;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ---------- Phones and small tablets ---------- */
+@media (max-width: 768px) {
+    header {
+        padding: 0.8rem 1rem;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    nav ul {
+        justify-content: center;
+        row-gap: 4px;
+    }
+
+    nav ul li {
+        margin: 0 6px;
+    }
+
+    nav ul li a {
+        font-size: 0.9rem;
+    }
+
+    .hero,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 40px 1.5rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .container {
+        padding: 40px 1.5rem;
+    }
+}

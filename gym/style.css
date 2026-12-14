@@ -1,0 +1,242 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --lime: #a3e635;
+  --black: #0a0a0a;
+  --grey: #171717;
+  --text: #e5e5e5;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* so the fixed navbar does not cover section titles */
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--black);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; }
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  background: rgba(10, 10, 10, 0.9);
+  z-index: 10;
+}
+
+.logo { font-size: 1.7rem; font-weight: 900; color: #fff; letter-spacing: 2px; }
+.logo span { color: var(--lime); }
+
+.navbar nav a {
+  color: var(--text);
+  margin-left: 22px;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.navbar nav a:hover { color: var(--lime); }
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 8%;
+  background:
+    linear-gradient(90deg, rgba(10, 10, 10, 0.95) 30%, rgba(10, 10, 10, 0.4)),
+    radial-gradient(circle at 80% 50%, #65a30d, #0a0a0a 60%);
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.1;
+}
+
+.hero h1 span { color: var(--lime); }
+.hero p { font-size: 1.3rem; margin: 15px 0 28px; color: #a3a3a3; }
+
+.btn {
+  display: inline-block;
+  width: fit-content;
+  padding: 14px 36px;
+  background: var(--lime);
+  color: #000;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(163, 230, 53, 0.4);
+}
+
+.btn.small { padding: 10px 26px; }
+
+/* Stats strip */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 40px 8%;
+  background: var(--lime);
+  color: #000;
+  text-align: center;
+}
+
+.stats strong { display: block; font-size: 2.3rem; font-weight: 900; line-height: 1.2; }
+
+/* Sections */
+.section { padding: 90px 8%; }
+.section.dark { background: var(--grey); }
+
+.title {
+  text-align: center;
+  font-size: 2.3rem;
+  text-transform: uppercase;
+  margin-bottom: 45px;
+}
+
+.title span { color: var(--lime); }
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: var(--grey);
+  padding: 35px 25px;
+  text-align: center;
+  border-radius: 12px;
+  border-top: 4px solid transparent;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: var(--lime);
+}
+
+.card span { font-size: 3rem; }
+.card h3 { margin: 8px 0 4px; color: #fff; }
+
+/* Plans */
+.plan {
+  position: relative; /* lets the "Most Popular" badge sit on the top edge */
+  background: var(--black);
+  padding: 40px 25px;
+  text-align: center;
+  border-radius: 14px;
+  border: 2px solid #262626;
+  transition: transform 0.3s;
+}
+
+.plan:hover { transform: translateY(-8px); }
+
+.plan h3 { font-size: 1.4rem; color: #fff; }
+.plan .price { font-size: 2.4rem; font-weight: bold; color: var(--lime); margin: 8px 0 15px; }
+.plan small { font-size: 1rem; color: #a3a3a3; }
+.plan ul { list-style: none; margin-bottom: 25px; }
+.plan li { padding: 6px 0; border-bottom: 1px solid #262626; }
+
+.plan.popular {
+  border-color: var(--lime);
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(163, 230, 53, 0.25);
+}
+
+/* keep the popular card bigger when it is hovered too */
+.plan.popular:hover { transform: scale(1.05) translateY(-8px); }
+
+.badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 14px;
+  background: var(--lime);
+  color: #000;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+/* Form */
+.form {
+  max-width: 520px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.form input,
+.form select {
+  padding: 14px;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 2px solid #6b6b6b;
+  border-radius: 8px;
+  background: var(--grey);
+  color: var(--text);
+  outline: none;
+}
+
+.form input:focus,
+.form select:focus { border-color: var(--lime); }
+
+footer {
+  text-align: center;
+  padding: 22px;
+  background: #000;
+  color: #a3a3a3;
+}
+
+@media (max-width: 700px) {
+  .hero h1 { font-size: 2.6rem; }
+  .navbar nav a { margin-left: 10px; font-size: 0.75rem; }
+  .plan.popular,
+  .plan.popular:hover { transform: none; }
+}
+
+/* Phones: put the logo above the links so nothing wraps badly */
+@media (max-width: 600px) {
+  html { scroll-padding-top: 110px; }
+  .navbar { flex-direction: column; gap: 6px; padding: 10px 5%; }
+  .navbar nav a { margin: 0 8px; }
+  .section { padding: 70px 6%; }
+  .stats div { flex: 1 1 40%; } /* 2 x 2 grid of numbers */
+}

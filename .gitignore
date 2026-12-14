@@ -1,0 +1,11 @@
+# Private: personal documents must never go online
+*WhatsApp Image*
+css/*.jpeg
+
+# Not used by any page
+Images/profit.png
+
+# Large originals; the pages use the small .jpg copies
+travel/img/*.png
+
+.DS_Store

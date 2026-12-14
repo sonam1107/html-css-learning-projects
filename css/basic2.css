@@ -1,0 +1,46 @@
+body
+{
+    margin: 0;
+    padding: 0;
+}
+h1
+{
+    background-color: dodgerblue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.hint
+{
+    text-align: center;
+    color: #444;
+}
+div
+{
+    height: 3cm;
+    width: 3cm;
+    border: 1px solid gray;
+    margin: 20px auto; /* auto left/right = centred box */
+    line-height: 3cm;
+    text-align: center;
+    border-radius: 5px;
+}
+.a{background-color: red;}
+.b{background-color: yellow;}
+.c{background-color: green; color: white;}
+
+.a:hover
+{
+    transform: rotate(360deg);
+    transition: 2s;
+}
+.b:hover
+{
+    transform: perspective(400px) rotateX(360deg); /* perspective makes it look 3D */
+    transition: 3s;
+}
+.c:hover
+{
+    transform: perspective(400px) rotateY(360deg);
+    transition: 3s;
+}

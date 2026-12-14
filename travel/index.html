@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wanderlust Travels - affordable tour packages to Goa, Manali, Jaipur and Kerala.">
+  <title>Wanderlust Travels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo"><span aria-hidden="true">✈️</span> Wanderlust</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#places">Destinations</a>
+      <a href="#why">Why Us</a>
+      <a href="#enquiry">Enquiry</a>
+    </nav>
+  </header>
+
+  <main>
+  <section id="home" class="hero">
+    <h1>Explore the <span>Beauty</span> of India</h1>
+    <p>Affordable tour packages for students, families and friends.</p>
+    <a href="#places" class="btn">See Destinations</a>
+  </section>
+
+  <section id="places" class="section">
+    <h2 class="title">Popular Destinations</h2>
+    <div class="grid">
+      <div class="place goa">
+        <img src="img/goa.jpg" alt="Goa beach with palm trees and blue sea" loading="lazy">
+        <div class="info"><h3>Goa</h3><p>Beaches &amp; nightlife</p><b>From ₹8,999</b></div>
+      </div>
+      <div class="place manali">
+        <img src="img/manali.jpg" alt="Snowy mountains and a river in Manali" loading="lazy">
+        <div class="info"><h3>Manali</h3><p>Snow &amp; mountains</p><b>From ₹10,499</b></div>
+      </div>
+      <div class="place jaipur">
+        <img src="img/jaipur.jpg" alt="Amber Fort in Jaipur beside a lake" loading="lazy">
+        <div class="info"><h3>Jaipur</h3><p>Forts &amp; culture</p><b>From ₹6,999</b></div>
+      </div>
+      <div class="place kerala">
+        <img src="img/kerala.jpg" alt="Green rice fields and palm trees in Kerala" loading="lazy">
+        <div class="info"><h3>Kerala</h3><p>Backwaters &amp; nature</p><b>From ₹11,999</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="section light">
+    <h2 class="title">Why Choose Us?</h2>
+    <div class="features">
+      <div class="feature"><span aria-hidden="true">💰</span><h3>Best Price</h3><p>Budget friendly packages.</p></div>
+      <div class="feature"><span aria-hidden="true">🏨</span><h3>Good Hotels</h3><p>Clean and comfortable stay.</p></div>
+      <div class="feature"><span aria-hidden="true">🛡️</span><h3>Safe Travel</h3><p>Trusted guides and drivers.</p></div>
+      <div class="feature"><span aria-hidden="true">📞</span><h3>24/7 Support</h3><p>We are always available.</p></div>
+    </div>
+  </section>
+
+  <section id="enquiry" class="section">
+    <h2 class="title">Plan Your Trip</h2>
+    <!-- Note: this form has no backend yet, so "Send Enquiry" only reloads the page. -->
+    <form class="form" action="#" method="post">
+      <label>Full Name
+        <input type="text" name="name" placeholder="e.g. Rahul Sharma" autocomplete="name" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+      </label>
+      <label>Destination
+        <select name="destination">
+          <option>Goa</option>
+          <option>Manali</option>
+          <option>Jaipur</option>
+          <option>Kerala</option>
+        </select>
+      </label>
+      <label>Special Request (optional)
+        <textarea name="message" rows="4" placeholder="Any special request?"></textarea>
+      </label>
+      <button type="submit" class="btn">Send Enquiry</button>
+    </form>
+  </section>
+  </main>
+
+  <footer><p>© 2026 Wanderlust Travels | Travel more, worry less <span aria-hidden="true">🌍</span></p></footer>
+
+</body>
+</html>

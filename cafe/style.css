@@ -1,0 +1,191 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --brown: #6f4e37;
+  --dark: #2b1b12;
+  --cream: #fff8f0;
+  --gold: #e0a458;
+  --gold-dark: #a8641f; /* darker gold so prices are readable on white */
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* so the fixed navbar does not cover section titles */
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--cream);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; }
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  background: rgba(43, 27, 18, 0.9);
+  z-index: 10;
+}
+
+.logo { color: var(--gold); font-size: 1.5rem; font-weight: bold; }
+
+.navbar nav a {
+  color: #fff;
+  margin-left: 22px;
+  transition: color 0.3s;
+}
+
+.navbar nav a:hover { color: var(--gold); }
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 8%;
+  color: #fff;
+  background:
+    linear-gradient(rgba(43, 27, 18, 0.7), rgba(111, 78, 55, 0.8)),
+    radial-gradient(circle at 20% 30%, #a97142, #2b1b12);
+}
+
+.hero h1 { font-size: 3.6rem; margin-bottom: 15px; }
+.hero p { font-size: 1.2rem; margin-bottom: 25px; color: #f3e1cc; }
+
+.btn {
+  display: inline-block;
+  padding: 12px 32px;
+  background: var(--gold);
+  color: var(--dark);
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: inherit; /* buttons don't use the page font by default */
+  transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover { transform: scale(1.08); background: #f1b872; }
+
+/* Sections */
+.section { padding: 90px 8%; }
+
+.title {
+  text-align: center;
+  font-size: 2.3rem;
+  color: var(--brown);
+  margin-bottom: 40px;
+}
+
+.title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: var(--gold);
+  margin: 10px auto 0;
+  border-radius: 4px;
+}
+
+/* Menu */
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.item {
+  background: #fff;
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(111, 78, 55, 0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(111, 78, 55, 0.3);
+}
+
+.emoji { font-size: 3rem; }
+.item h3 { margin: 8px 0 4px; color: var(--brown); }
+.item p { font-size: 0.95rem; margin-bottom: 8px; }
+.item b { color: var(--gold-dark); font-size: 1.2rem; }
+
+/* Offers */
+.offers {
+  text-align: center;
+  padding: 70px 8%;
+  color: #fff;
+  background: linear-gradient(90deg, var(--brown), var(--dark));
+}
+
+.offers h2 { font-size: 2.2rem; margin-bottom: 10px; }
+
+/* Form */
+.form {
+  max-width: 520px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: bold;
+  color: var(--brown);
+}
+
+.form input,
+.form select {
+  padding: 14px;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 2px solid #a98663;
+  border-radius: 10px;
+  background: #fff;
+  outline: none;
+}
+
+.form input:focus,
+.form select:focus { border-color: var(--gold); }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: var(--dark);
+  color: #f3e1cc;
+}
+
+address { font-style: normal; }
+footer a { color: var(--gold); }
+
+@media (max-width: 700px) {
+  .hero h1 { font-size: 2.4rem; }
+  .navbar nav a { margin-left: 10px; font-size: 0.85rem; }
+}
+
+/* Phones: put the logo above the links so nothing wraps badly */
+@media (max-width: 600px) {
+  html { scroll-padding-top: 110px; }
+  .navbar { flex-direction: column; gap: 6px; padding: 10px 5%; }
+  .navbar nav a { margin: 0 8px; }
+  .section { padding: 70px 6%; }
+}
