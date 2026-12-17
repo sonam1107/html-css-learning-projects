@@ -2,6 +2,8 @@
 
 Small websites I built while learning HTML and CSS: a school website, three business landing pages, CSS transform demos and my HTML notes. No frameworks and no JavaScript libraries, just plain HTML and CSS.
 
+Start at **`index.html`**: a home page that links to every project.
+
 | Prestige School | Brew & Bite Cafe |
 | --- | --- |
 | ![Prestige School home page](docs/screenshots/prestige.jpg) | ![Brew & Bite cafe page](docs/screenshots/cafe.jpg) |
@@ -39,7 +41,7 @@ No installation is needed.
    git clone https://github.com/sonam1107/html-css-learning-projects.git
    ```
 
-2. Open any start page from the table above in your browser, for example double-click `cafe/index.html`.
+2. Double-click `index.html` in the main folder. It shows all the projects as cards, and you can open each one from there. You can also open any start page from the table above directly.
 
 ## Notes
 

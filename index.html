@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML &amp; CSS Learning Projects | Sonam Sikarwar</title>
+    <meta name="description" content="Small websites I built while learning HTML and CSS: a school website, a cafe, a gym, a travel agency, CSS transforms and my HTML notes.">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            background: #f4f6fb;
+            color: #1f2937;
+            line-height: 1.5;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Top section */
+        header {
+            background: linear-gradient(135deg, #14294d, #2563eb);
+            color: #fff;
+            text-align: center;
+            padding: 56px 20px 64px;
+        }
+
+        header h1 {
+            font-size: clamp(1.8rem, 5vw, 2.6rem);
+            margin-bottom: 10px;
+        }
+
+        header p {
+            max-width: 620px;
+            margin: 0 auto;
+            color: #dbe5f8;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .tags span {
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 20px;
+            padding: 4px 12px;
+            font-size: 0.85rem;
+        }
+
+        /* Project cards */
+        main {
+            max-width: 1100px;
+            margin: -32px auto 0;
+            padding: 0 20px 48px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(20, 41, 77, 0.08);
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .card:hover,
+        .card:focus-visible {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 28px rgba(20, 41, 77, 0.18);
+        }
+
+        .card:focus-visible {
+            outline: 3px solid #2563eb;
+            outline-offset: 3px;
+        }
+
+        .card img {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            object-position: top;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .card-body {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            padding: 16px 18px 18px;
+        }
+
+        .card h2 {
+            font-size: 1.1rem;
+            color: #14294d;
+            margin-bottom: 6px;
+        }
+
+        .card p {
+            font-size: 0.93rem;
+            color: #4b5563;
+            flex: 1;
+        }
+
+        .open {
+            margin-top: 14px;
+            font-weight: 600;
+            color: #2563eb;
+        }
+
+        .badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #2563eb;
+            background: #e8efff;
+            border-radius: 4px;
+            padding: 2px 7px;
+            margin-bottom: 8px;
+            align-self: flex-start;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px 20px 36px;
+            font-size: 0.9rem;
+            color: #6b7280;
+        }
+
+        footer a {
+            color: #2563eb;
+            font-weight: 600;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .card {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>HTML &amp; CSS Learning Projects</h1>
+        <p>Small websites I built while learning HTML and CSS. Click any project to open it.</p>
+        <div class="tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Flexbox</span>
+            <span>CSS Grid</span>
+            <span>Responsive</span>
+        </div>
+    </header>
+
+    <main>
+        <div class="grid">
+            <a class="card" href="Webpage/myindex.html">
+                <img src="docs/screenshots/prestige.jpg" alt="Prestige School home page" loading="lazy">
+                <div class="card-body">
+                    <span class="badge">5 pages</span>
+                    <h2>Prestige School, Gwalior</h2>
+                    <p>School website with Home, About, Academics, Admissions and Contact pages and one shared stylesheet.</p>
+                    <span class="open">Open project &rarr;</span>
+                </div>
+            </a>
+
+            <a class="card" href="cafe/index.html">
+                <img src="docs/screenshots/cafe.jpg" alt="Brew &amp; Bite cafe page" loading="lazy">
+                <div class="card-body">
+                    <span class="badge">Landing page</span>
+                    <h2>Brew &amp; Bite Cafe</h2>
+                    <p>Cafe landing page with a menu, offers and a table booking form.</p>
+                    <span class="open">Open project &rarr;</span>
+                </div>
+            </a>
+
+            <a class="card" href="gym/index.html">
+                <img src="docs/screenshots/gym.jpg" alt="IronCore Fitness gym page" loading="lazy">
+                <div class="card-body">
+                    <span class="badge">Landing page</span>
+                    <h2>IronCore Fitness</h2>
+                    <p>Gym page with programs, stats, membership plans and a join form.</p>
+                    <span class="open">Open project &rarr;</span>
+                </div>
+            </a>
+
+            <a class="card" href="travel/index.html">
+                <img src="docs/screenshots/travel.jpg" alt="Wanderlust Travels page" loading="lazy">
+                <div class="card-body">
+                    <span class="badge">Landing page</span>
+                    <h2>Wanderlust Travels</h2>
+                    <p>Travel agency page with photo cards for Goa, Jaipur, Kerala and Manali, and an enquiry form.</p>
+                    <span class="open">Open project &rarr;</span>
+                </div>
+            </a>
+
+            <a class="card" href="css/basic.html">
+                <img src="docs/screenshots/transforms-2d.jpg" alt="2D transformation demo" loading="lazy">
+                <div class="card-body">
+                    <span class="badge">CSS demo</span>
+                    <h2>2D Transforms</h2>
+                    <p>Hover over the boxes to rotate, move, scale and skew them.</p>
+                    <span class="open">Open project &rarr;</span>
+                </div>
+            </a>
+
+            <a class="card" href="css/basic2.html">
+                <img src="docs/screenshots/transforms-3d.jpg" alt="3D transformation demo" loading="lazy">
+                <div class="card-body">
+                    <span class="badge">CSS demo</span>
+                    <h2>3D Transforms</h2>
+                    <p>Hover over the boxes to see 3D rotation with perspective.</p>
+                    <span class="open">Open project &rarr;</span>
+                </div>
+            </a>
+
+            <a class="card" href="css/index.html">
+                <img src="docs/screenshots/early-portfolio.jpg" alt="My first portfolio page" loading="lazy">
+                <div class="card-body">
+                    <span class="badge">Portfolio</span>
+                    <h2>My First Portfolio</h2>
+                    <p>My first portfolio page, made with only HTML and CSS.</p>
+                    <span class="open">Open project &rarr;</span>
+                </div>
+            </a>
+
+            <a class="card" href="Webpage/mycourse.html">
+                <img src="docs/screenshots/html-notes.jpg" alt="HTML notes table" loading="lazy">
+                <div class="card-body">
+                    <span class="badge">Notes</span>
+                    <h2>HTML Notes</h2>
+                    <p>My notes from an HTML basics course: introduction and HTML editors.</p>
+                    <span class="open">Open project &rarr;</span>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        Made by Sonam Sikarwar &middot;
+        <a href="https://sonam1107.github.io">Portfolio</a> &middot;
+        <a href="https://github.com/sonam1107/html-css-learning-projects">Code on GitHub</a>
+    </footer>
+</body>
+</html>
